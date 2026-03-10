@@ -1,0 +1,56 @@
+.transfer-container {
+  max-width: 420px;
+  margin: 30px auto;
+  padding: 25px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.transfer-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.transfer-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.transfer-form label {
+  margin: 10px 0 5px;
+  font-weight: 600;
+}
+
+.transfer-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.transfer-form input:focus {
+  border-color: #4f46e5;
+}
+
+.transfer-form button {
+  margin-top: 20px;
+  padding: 12px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.transfer-form button:hover {
+  background: #4338ca;
+}
+
+.transfer-message {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: 600;
+}

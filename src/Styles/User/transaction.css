@@ -1,0 +1,39 @@
+/* Transactions Page Styles */
+.transactions-container {
+  padding: 30px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.transactions-container h2 {
+  margin-bottom: 20px;
+}
+
+.transactions-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.transactions-table th,
+.transactions-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #f1f2f6;
+}
+
+.transactions-table th {
+  background-color: #dcdde1;
+  color: #2f3640;
+  font-weight: 600;
+}
+
+.transactions-table td.credit {
+  color: #44bd32;
+  font-weight: bold;
+}
+
+.transactions-table td.debit {
+  color: #e84118;
+  font-weight: bold;
+}

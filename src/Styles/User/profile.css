@@ -1,0 +1,82 @@
+.profile-container {
+  padding: 40px;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.profile-title {
+  margin-bottom: 25px;
+  color: #1e293b;
+  font-size: 28px;
+}
+
+.profile-card {
+  max-width: 600px;
+  background: #ffffff;
+  padding: 25px 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.profile-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 16px;
+}
+
+.profile-row:last-child {
+  border-bottom: none;
+}
+
+.profile-row span:first-child {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.profile-row span:last-child {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+/* Badges */
+.badge {
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: bold;
+  color: white;
+}
+
+.badge.role {
+  background: #6366f1;
+}
+
+.badge.type {
+  background: #0ea5e9;
+}
+
+.badge.active {
+  background: #22c55e;
+}
+
+.badge.blocked {
+  background: #ef4444;
+}
+
+/* Balance Highlight */
+.balance {
+  color: #16a34a;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Loading */
+.loading {
+  text-align: center;
+  margin-top: 50px;
+  color: #334155;
+}
